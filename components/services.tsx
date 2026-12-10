@@ -42,7 +42,7 @@ export function Services() {
   ]
 
   return (
-    <section id="services" className="py-20 lg:py-32">
+    <section id="services" className="scroll-mt-20 py-20 lg:py-32">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="mb-16 text-center">
           <h2 className="mb-4 text-4xl font-bold tracking-tight text-balance lg:text-5xl">

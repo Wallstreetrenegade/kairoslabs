@@ -23,7 +23,7 @@ export function CTA() {
               extraordinary together.
             </p>
 
-            <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <div className="flex justify-center">
               <Button
                 size="default"
                 className="group bg-primary hover:bg-primary/90 text-primary-foreground"
@@ -31,9 +31,6 @@ export function CTA() {
               >
                 Schedule a Consultation
                 <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </Button>
-              <Button size="default" variant="outline" className="border-border bg-black/20 hover:bg-secondary">
-                View Case Studies
               </Button>
             </div>
           </div>

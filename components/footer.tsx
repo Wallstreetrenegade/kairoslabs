@@ -2,7 +2,7 @@ import Link from "next/link"
 
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-background py-12">
+    <footer id="contact" className="scroll-mt-20 border-t border-border bg-background py-12">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div>
